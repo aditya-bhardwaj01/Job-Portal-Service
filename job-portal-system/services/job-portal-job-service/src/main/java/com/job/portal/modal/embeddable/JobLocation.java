@@ -1,0 +1,21 @@
+package com.job.portal.modal.embeddable;
+
+import jakarta.persistence.Embeddable;
+import jakarta.persistence.Entity;
+import lombok.*;
+
+@Embeddable
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class JobLocation {
+
+    private String address;
+    private String city;
+    private String country;
+    private String state;
+    private String zipCode;
+
+}
