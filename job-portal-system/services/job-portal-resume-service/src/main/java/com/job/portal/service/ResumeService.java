@@ -1,0 +1,27 @@
+package com.job.portal.service;
+
+import com.job.portal.dto.PersonalInfoResponse;
+import com.job.portal.dto.ResumeResponse;
+import com.job.portal.modal.Resume;
+import com.job.portal.payload.CreateResumeRequest;
+
+import java.util.List;
+
+public interface ResumeService {
+
+    ResumeResponse createResume(Long candidateId, CreateResumeRequest req);
+
+    ResumeResponse getResumeById(Long resumeId, Long candidateId) throws Exception;
+
+    List<ResumeResponse> getMyResumes(Long candidateId);
+
+    ResumeResponse updatePersonalInfo(Long resumeId, Long candidateId, PersonalInfoResponse req) throws Exception;
+
+    ResumeResponse updateSummary(Long resumeId, Long candidateId, String summary) throws Exception;
+
+    ResumeResponse setDefaultResume(Long resumeId, Long candidateId) throws Exception;
+
+    void deleteResume(Long resumeId, Long candidateId) throws Exception;
+
+    Resume getResumeEntity(Long resumeId) throws Exception;
+}

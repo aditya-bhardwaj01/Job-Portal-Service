@@ -19,8 +19,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Enum" />
-        <option value="Interface" />
         <option value="Class" />
+        <option value="Interface" />
       </list>
     </option>
   </component>
@@ -36,27 +36,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.JobPortalCompanyServiceApplication.executor": "Run",
-    "Application.JobPortalJobServiceApplication.executor": "Run",
-    "Application.JobPortalUserServiceApplication.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0",
-    "settings.editor.selected.configurable": "com.github.copilot.settings.customization.CustomizationConfigurable"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.JobPortalCompanyServiceApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.JobPortalCompanyServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JobPortalJobServiceApplication (1).executor&quot;: &quot;Run&quot;,
+    &quot;Application.JobPortalJobServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JobPortalResumeServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JobPortalUserServiceApplication.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/SDE/projects/Job Portal/job-portal-system&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.31748468&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="com.job.portal.payload" />
       <recent name="com.job.portal.dto" />
-      <recent name="com.job.portal.service" />
       <recent name="com.job.portal.domain" />
-      <recent name="com.job.portal.modal.embeddable" />
+      <recent name="com.job.portal.modal" />
+      <recent name="com.job.portal.service" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\SDE\projects\Job Portal\job-portal-system\services\job-portal-user-service\src\main\java" />
@@ -64,9 +68,12 @@
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="com.job.portal" />
     </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.job.portal.dto" />
+    </key>
   </component>
-  <component name="RunManager" selected="Application.JobPortalJobServiceApplication">
-    <configuration name="JobPortalCompanyServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.JobPortalResumeServiceApplication">
+    <configuration name="JobPortalCompanyServiceApplication (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.job.portal.JobPortalCompanyServiceApplication" />
       <module name="job-portal-company-service" />
       <extension name="coverage">
@@ -79,7 +86,22 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="JobPortalJobServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+    <configuration name="JobPortalCompanyServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="21 (2)" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="com.job.portal.JobPortalCompanyServiceApplication" />
+      <module name="job-portal-system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.job.portal.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JobPortalJobServiceApplication (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.job.portal.JobPortalJobServiceApplication" />
       <module name="job-portal-job-service" />
       <extension name="coverage">
@@ -92,9 +114,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="JobPortalResumeServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.job.portal.JobPortalResumeServiceApplication" />
+      <module name="job-portal-resume-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.job.portal.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JobPortalUserServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.job.portal.JobPortalUserServiceApplication" />
+      <module name="job-portal-user-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.job.portal.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.JobPortalJobServiceApplication" />
+        <item itemvalue="Application.JobPortalResumeServiceApplication" />
+        <item itemvalue="Application.JobPortalJobServiceApplication (1)" />
+        <item itemvalue="Application.JobPortalUserServiceApplication" />
+        <item itemvalue="Application.JobPortalCompanyServiceApplication (1)" />
         <item itemvalue="Application.JobPortalCompanyServiceApplication" />
       </list>
     </recent_temporary>
